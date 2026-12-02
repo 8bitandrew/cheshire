@@ -216,10 +216,12 @@ Before declaring the project done, run a dedicated **Verification & Review Pass*
 2. **Architecture & Maintainability Check:** Confirm no over-engineering crept
    in, module boundaries match `ARCHITECTURE.md`, no dead code or debug junk
    remains, and extension seams are clean.
-3. **Real Execution Verification:** Actually run the built tool or game as a
-   user would (CLI commands, dev/prod build, headless browser smoke test for
-   web/games) and inspect outputs/logs—never assume passing unit tests alone
-   means the app launches cleanly.
+3. **Real Execution & Visual/UX Verification:** Actually run the built tool or
+   game as a user would (CLI commands, dev/prod build, headless browser smoke
+   test for web/games) and inspect outputs/logs—never assume passing unit tests
+   alone means the app launches cleanly. When the project has a visual UI or
+   game viewport, also verify layout clarity, intuitive control placement,
+   readable contrast, smooth responsiveness, and zero clipping/overlap.
 4. **Cross-Model / Independent Critique:** Whenever subagents are available,
    have a fresh reviewer agent (without implementation bias) audit the diff
    against `REQUIREMENTS.md` and hunt for missed edge cases or subtle bugs.

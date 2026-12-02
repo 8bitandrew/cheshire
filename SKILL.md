@@ -106,7 +106,7 @@ Generate all six self-contained files inside that single directory:
 | :--- | :--- |
 | `START_HERE.md` | Master one-shot execution contract, reading order, environment rule, and definition of done for any implementing agent. |
 | `REQUIREMENTS.md` | Complete vision, explicit/implicit/hidden requirements, edge-case behavior matrix, non-goals, assumptions, and testable acceptance criteria. |
-| `ARCHITECTURE.md` | Right-sized architecture, stack/tooling choices, module boundaries, data/state models, extensibility seams, and AI-maintainability rules. |
+| `ARCHITECTURE.md` | Right-sized architecture, stack/tooling choices, module boundaries, data/state models, extensibility seams, AI-maintainability rules, and UI/visual & UX craft standards (for user-facing apps, games, and TUIs). |
 | `ORCHESTRATION.md` | Self-orchestration playbook: cloud-first/local-fallback strategy, autonomous tooling selection, value-optimized multi-model routing, conditional divide-and-conquer parallelism, context hygiene/anti-drift rules, verification guardrails, and self-review protocol. |
 | `MILESTONES.md` | Ordered, **non-blocking**, context-budgeted implementation milestones with explicit scope and concrete verification gates (never pausing between milestones). |
 | `PROJECT_MEMORY.md` | Living project state, initial ADR log, build/test cheatsheet, and update rules so future AI sessions onboard instantly with minimal code discovery. |
@@ -136,7 +136,9 @@ Before finishing, validate the generated blueprint folder:
       from the user's prompt and Q&A is captured with concrete expected
       behavior.
 - [ ] Technical choices are right-sized (not over-engineered), modular, and
-      optimized for future AI-agent maintainability and enhancement.
+      optimized for future AI-agent maintainability and enhancement (including
+      clean, minimal, performant UI/visual & UX craft standards whenever the
+      project has a user interface or game visuals).
 - [ ] `ORCHESTRATION.md` specifies:
   - Cloud/sandbox-first build & verification with local fallback.
   - Multi-model value routing (matching model capability/cost to task

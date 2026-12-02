@@ -29,8 +29,10 @@ Check every item below and decide whether it applies:
   import/export, migration path if schemas evolve later, secrets/credential
   handling, input sanitization.
 - **Configuration & ergonomics:** CLI flags/help/exit codes, keyboard shortcuts,
-  responsive layouts, progress feedback for slow operations, cancellation/Ctrl-C
-  cleanup, deterministic/machine-readable output where useful (e.g., `--json`).
+  clean uncluttered UI with intuitive control placement, calm readable visual
+  hierarchy, instant interactive feedback, responsive layouts, progress
+  feedback for slow operations, cancellation/Ctrl-C cleanup,
+  deterministic/machine-readable output where useful (e.g., `--json`).
 - **Boundaries & scale:** Large files, huge lists, Unicode/special characters,
   timezones/DST, concurrency/race conditions, duplicate submissions, rate limits.
 
@@ -44,9 +46,10 @@ Check every item below and decide whether it applies:
 - **Simulation & timing:** Fixed-timestep or delta-clamped update loop so physics
   and game speed stay deterministic across refresh rates and tab-switching
   (auto-pause on blur/tab hide).
-- **Feedback, clarity & game feel:** HUD readability, visual/audio cues for
-  actions and damage/scoring, difficulty curve/pacing, tutorialization or
-  instant understandability, mute/volume toggle.
+- **Feedback, clarity & game feel:** Clean uncluttered HUD, crisp figure-ground
+  visual clarity and easy-on-the-eyes palette, smooth performant transitions,
+  visual/audio cues for actions and damage/scoring, difficulty curve/pacing,
+  tutorialization or instant understandability, mute/volume toggle.
 - **Persistence & replayability:** High scores, save/load, settings persistence,
   deterministic RNG seeding (huge win for debugging, replays, and automated
   testing).

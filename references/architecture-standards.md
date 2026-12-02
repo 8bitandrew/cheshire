@@ -100,3 +100,57 @@ In `blueprint/ARCHITECTURE.md`, explicitly specify:
    `src/game/enemies.ts`...").
 5. **Explicit Anti-Goals / Complexity Cap:** What *not* to build or over-engineer
    in v1.
+
+---
+
+## 5. UI, Visual Craft & Frontend UX Standards (When Applicable)
+
+Whenever the project has a visual UI, game viewport/HUD, or interactive
+terminal UI (omit for pure headless libraries or backend-only APIs), bake
+strong frontend craft directly into `blueprint/ARCHITECTURE.md` and
+`blueprint/REQUIREMENTS.md` so the result feels seamless, intentional, and easy
+on the eyes:
+
+### A. Minimal, Calm & Cohesive Aesthetics
+- **Simple where it can be simple:** Keep primary views uncluttered with
+  generous breathing room/whitespace. Use progressive disclosure (secondary
+  menus, drawers, collapsible panels) instead of crowding advanced controls
+  onto the main screen.
+- **Easy on the eyes:** Choose a cohesive, harmonious color palette with
+  comfortable contrast (WCAG AA readability for text/controls; avoid harsh
+  clashing neons or noisy backgrounds), a clear typographic hierarchy (2–3
+  consistent sizes/weights), and a single small set of design tokens
+  (colors, spacing scale, radii, shadows/borders) defined in one place.
+
+### B. Intuitive Frontend UX ("Things Are Where They Should Be")
+- **Natural mental models & placement:** Follow established layout and
+  navigation conventions so controls sit where users instinctively look for
+  them. Make primary actions visually distinct from secondary and destructive
+  actions (with safe confirmation or undo for destructive steps).
+- **Clear affordances & immediate feedback:** Every interactive element must
+  look interactive and respond immediately (hover, focus-visible, active,
+  disabled, loading, empty, success, and inline error states—no dead clicks or
+  silent no-ops).
+- **Keyboard & accessibility basics:** Sensible tab/focus order, visible focus
+  rings, keyboard shortcuts for frequent actions, and responsive layouts that
+  never clip, overlap, or break across viewport sizes.
+
+### C. Performant, Seamless Feel
+- **Fast & jank-free:** Target smooth 60fps+ rendering and transitions. Animate
+  only compositor-friendly properties (`transform`, `opacity`), prevent layout
+  shift (reserve dimensions for dynamic content), and keep interactions snappy
+  with zero bloated visual dependencies that slow startup or frame pacing.
+
+### D. Game Visuals & Readability (For Games)
+- **Instant figure-ground clarity:** Interactive entities, projectiles,
+  hazards, and collectibles must read immediately against calmer background
+  layers.
+- **Unobtrusive HUD & smooth flow:** Keep HUD information minimal, crisp, and
+  anchored cleanly out of the gameplay focal zone. Ensure title → play → pause
+  → game-over → restart transitions feel fluid, responsive, and visually
+  consistent.
+
+### E. CLI / TUI Ergonomics (For Terminal Tools)
+- Clean scannable hierarchy, aligned columns/tables, restrained purposeful
+  color (respecting `NO_COLOR` / non-TTY pipes), and crisp actionable error
+  formatting.
