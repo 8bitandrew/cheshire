@@ -95,7 +95,7 @@ When instructed to build/execute this project:
 *(Inferred to ensure completeness, polish, and zero surprise gaps)*
 - **HID-01 (Error & Empty States):** <Behavior on first run, missing data, invalid input, failures>
 - **HID-02 (State & Persistence):** <Saving, loading, atomic writes, resets, migration/versioning>
-- **HID-03 (UX / Controls / Accessibility / Game Feel):** <Responsiveness, keyboard/input rules, pause/blur handling, audio/mute, feedback>
+- **HID-03 (UX, Visual Craft & Ergonomics):** <Minimal, uncluttered, easy-on-the-eyes UI/visual direction, intuitive control placement, responsive layout, immediate interactive feedback, keyboard/accessibility support, pause/blur handling, audio/mute>
 - **HID-04 (Performance, Security & Portability):** <Timing determinism, resource cleanup, safe input handling, cross-platform behavior>
 
 ## 4. Edge-Case & Failure-Mode Matrix
@@ -183,6 +183,12 @@ in `PROJECT_MEMORY.md`.)*
 
 ## 7. Complexity Guardrails (Do Not Over-Engineer)
 - <Explicit things NOT to introduce in v1, e.g., no custom ECS engine, no external DB server, no plugin loader>
+
+## 8. UI, Visual Craft & UX Direction *(Omit if pure headless library/API)*
+- **Visual Style & Palette:** <Calm, cohesive, easy-on-the-eyes palette with accessible contrast, clean typography, and centralized design tokens>
+- **Layout & Minimalism:** <Simple uncluttered primary layout, intuitive placement of primary vs. secondary/destructive actions, progressive disclosure where appropriate, clean responsive behavior>
+- **Interactions & Performance:** <Crisp hover/focus/active/loading/empty/error feedback, keyboard navigation, GPU-friendly transitions (`transform`/`opacity`), zero layout shift, smooth 60fps+ feel>
+- **Game Visual Clarity *(games only)*:** <Figure-ground separation between entities and background, minimal unobtrusive HUD, fluid state transitions>
 ````
 
 ---
@@ -326,7 +332,9 @@ Before finishing the final milestone, perform an independent review pass (Tier
 2. Verify all invariants in `ARCHITECTURE.md` hold (e.g., pure core isolation,
    no dead code, no leftover debug logs, clean error handling).
 3. Exercise the actual software/game end-to-end like a real user trying to break
-   it (invalid inputs, rapid actions, restarts, resize/interrupts).
+   it (invalid inputs, rapid actions, restarts, resize/interrupts) and, when a
+   UI or game viewport exists, verify visual polish, comfortable contrast,
+   clean layout alignment, responsive performance, and intuitive control flow.
 4. Fix every bug found, re-run the full verification suite, and confirm a clean
    green run.
 
@@ -402,10 +410,11 @@ stay truthful to the codebase. Never leave stale docs behind.
   - Full build, typecheck, lint, unit + integration tests, and real runtime launch pass.
   - `PROJECT_MEMORY.md` updated.
 
-## Milestone 3: Edge Cases, Hidden Requirements & Polish
+## Milestone 3: Edge Cases, Hidden Requirements & Visual/UX Polish
 - **Objective:** Implement and test every `HID-*` and `EC-*` item from
   `REQUIREMENTS.md` (error handling, empty/boundary states, persistence safety,
-  UX/controls/game feel, accessibility).
+  minimal/intuitive UI polish, visual readability, responsive performance,
+  controls/game feel, accessibility).
 - **Recommended Model Tier:** Tier 2 (implementation & edge-case tests) + Tier 1 (edge-case audit)
 - **Deliverables:**
   - Complete coverage of every edge case in `REQUIREMENTS.md`.
