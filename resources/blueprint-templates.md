@@ -422,7 +422,11 @@ stay truthful to the codebase. Never leave stale docs behind.
   - 100% of `AC-*` acceptance criteria verified.
   - Clean repository delivered to target workspace (no stray temp/debug files).
   - Finalized `PROJECT_MEMORY.md`, updated `ARCHITECTURE.md` (if anything shifted),
-    and a concise user-facing `README.md` for running/using `<Project Name>`.
+    a concise user-facing `README.md` for running/using `<Project Name>`, and a
+    concise root `AGENTS.md` pointer (or appended section if one already exists)
+    directing future AI sessions to read `blueprint/PROJECT_MEMORY.md` and
+    `blueprint/ARCHITECTURE.md` first and update `blueprint/PROJECT_MEMORY.md`
+    before finishing.
 - **Final Verification Gate:**
   - Clean build + typecheck + lint + full test suite + real runtime smoke test all green.
   - `START_HERE.md` status updated to "Implemented / Maintenance".

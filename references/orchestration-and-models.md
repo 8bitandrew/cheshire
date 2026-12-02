@@ -253,3 +253,12 @@ session:
 Future agents opening the repo are instructed in `START_HERE.md` to read
 `PROJECT_MEMORY.md` and `ARCHITECTURE.md` **first** to build an accurate mental
 model quickly, then inspect source files selectively as needed.
+
+### Auto-Discovery Pointer (Added During Build Delivery)
+To ensure future AI sessions discover `blueprint/PROJECT_MEMORY.md`
+automatically without the user having to remind them, the implementing agent
+creates (or appends to) a concise 5-line `AGENTS.md` at the repository root
+during the final delivery milestone pointing directly to
+`blueprint/PROJECT_MEMORY.md` and `blueprint/ARCHITECTURE.md` (with the rule to
+update `PROJECT_MEMORY.md` before finishing). Blueprint-only generation keeps
+all output strictly inside the single `blueprint/` folder.

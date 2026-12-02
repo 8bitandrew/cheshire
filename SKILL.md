@@ -50,21 +50,25 @@ Execute these phases in order:
 Before responding to the user, thoroughly analyze the prompt using
 [discovery-and-questions.md](./references/discovery-and-questions.md):
 
-1. **Classify the Project:** Identify whether it is a software tool (CLI, web
+1. **Inspect the Workspace:** Check whether the target directory is empty
+   (greenfield) or contains an existing codebase. If existing code/tooling is
+   present, inspect its stack and conventions and build cleanly on top of them
+   unless the user explicitly asked for a fresh rewrite.
+2. **Classify the Project:** Identify whether it is a software tool (CLI, web
    app, desktop app, API, library, automation) or a game (genre, core loop,
    platform, rendering/input model), or a hybrid.
-2. **Extract Implicit & Hidden Requirements:** Surface unstated essentials
+3. **Extract Implicit & Hidden Requirements:** Surface unstated essentials
    (error handling, empty/boundary states, persistence, performance, controls,
    accessibility, packaging/distribution, security/data safety, game feel and
    state transitions).
-3. **Enumerate Edge Cases & Failure Modes:** Identify realistic corner cases and
+4. **Enumerate Edge Cases & Failure Modes:** Identify realistic corner cases and
    define sensible default behaviors for each.
-4. **Gauge User Technical Depth:** Note whether the user volunteered stack,
+5. **Gauge User Technical Depth:** Note whether the user volunteered stack,
    language, framework, or architectural details.
    - If they did **not**, do not ask technical questions unless a technical
      choice directly impacts product direction, user-facing compatibility, or
      long-term maintainability.
-5. **Draft Opinionated Assumptions:** For every non-critical open choice, select
+6. **Draft Opinionated Assumptions:** For every non-critical open choice, select
    the best default for reliability, simplicity, and future AI maintainability.
 
 ### Phase 2: Minimal Clarification Loop (Only If Genuinely Needed)
